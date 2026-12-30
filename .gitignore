@@ -1,0 +1,11 @@
+out/
+.DS_Store
+*.keystore
+*.jks
+*.p12
+*.key
+*.pass
+*.idsig
+node_modules/
+local.properties
+.env*

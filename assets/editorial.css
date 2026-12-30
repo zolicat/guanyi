@@ -1,0 +1,52 @@
+/* Public photographs are fitted without trimming off shoes or headwear. */
+.live-tabs{border-bottom:1px solid var(--line);margin-bottom:10px;gap:8px}
+.live-tabs .facets{gap:clamp(14px,4vw,34px)}
+.live-tabs .facets button.active:after{left:0;right:0}
+.live-tabs+.channels{margin:0 0 12px}
+.live-caption{font-size:13px;color:var(--quiet);margin:0 0 11px;letter-spacing:.035em}
+.live-caption .textlink,.live-warning .textlink{min-height:42px}
+.live-warning{display:flex;align-items:center;justify-content:space-between;gap:15px;border-left:2px solid var(--accent);padding:2px 0 2px 12px;margin:0 0 17px}
+.live-warning .hint{margin:0}
+.awaiting>div{aspect-ratio:3/4;background:var(--layer);border-radius:3px}
+.street-card .frame{aspect-ratio:2/3;border-radius:3px}
+.street-card .frame img,.street-photo img,.edition-pair img{object-fit:contain;height:100%}
+.street-card .meta{display:flex;justify-content:space-between;gap:5px;line-height:1.5}
+.street-card .meta small{font-size:11px;letter-spacing:.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.street-card time{font-family:var(--serif);font-variant-numeric:tabular-nums;font-size:12px;flex-shrink:0}
+.street-card .multi{position:absolute;bottom:7px;left:7px;padding:3px 7px;background:#1f1e1aca;color:#fffdf6;font-size:11px;border-radius:3px}
+.street-card .save.over{background:#17161055;min-width:34px;min-height:38px;border-radius:3px;top:6px;right:6px}
+.street-card .save.over[aria-pressed=true]{background:#672833d9}
+.column-list button{width:100%;padding:15px 0;border-bottom:1px solid var(--line)}
+.column-list small,.board-reference small{display:block;margin-top:4px}
+.column-list button:last-child{border:0}
+.street-reader .portrait,.street-reader .article{min-width:0}
+.street-roll{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:4px}
+.street-roll::-webkit-scrollbar{display:none}
+.street-roll figure{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+.street-photo{position:relative;width:100%;height:clamp(280px,132vw,65vh);display:block;overflow:hidden;background:var(--layer);touch-action:pan-x pan-y pinch-zoom}
+.street-photo svg{background:#1d1816aa;position:absolute;right:12px;bottom:12px;color:#fffaf3;padding:8px;box-sizing:content-box;border-radius:50%}
+.roll-control{min-height:45px;font-variant-numeric:tabular-nums;color:var(--quiet);font-size:13px}
+.roll-control .icon:last-child{margin-right:-11px}
+.street-reader .kicker{margin-top:11px}
+.street-reader .chips{margin:15px 0}
+.board-reference{width:100%;gap:12px;padding:0 0 12px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.board-reference img{width:48px;height:62px;object-fit:contain;background:var(--layer)}
+.edition-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;width:100%}
+.edition-pair img{aspect-ratio:2/3;height:auto;background:var(--layer);border-radius:2px}
+.edition-front h1{font-size:clamp(23px,5.7vw,30px);letter-spacing:.01em}
+.edition-front .prose{font-size:14px}
+.issue-top .textlink{letter-spacing:.02em;min-height:40px}
+.street-card img.unavailable,.street-photo img.unavailable,.edition-pair img.unavailable{padding:10px;color:var(--quiet);font-size:13px}
+@media(min-width:700px){
+  .street-reader .portrait{max-width:none}
+  .street-photo{height:clamp(380px,56vw,72vh)}
+  .live-tabs .facets{gap:36px}
+  .edition-front{grid-template-columns:1.2fr 1fr;gap:32px}
+}
+@media(max-width:359px){
+  .live-tabs .facets{gap:14px}
+  .live-tabs .facets button{font-size:14px}
+  .street-card .cardtitle{font-size:14px}
+  .street-card .meta{display:block}
+  .street-card .meta small{display:block}
+}
